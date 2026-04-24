@@ -1,0 +1,21 @@
+{
+  "title": "Менеджери",
+  "subtitle": "Команда та ефективність",
+  "table.name": "Ім'я",
+  "table.role": "Роль",
+  "table.franchise": "Франшиза",
+  "table.leads": "Ліди",
+  "table.members": "Учасники",
+  "table.calls": "Дзвінки",
+  "table.revenue": "Дохід",
+  "table.conversion": "Конверсія",
+  "detail.leadsManaged": "Лідів",
+  "detail.conversions": "Конверсій",
+  "detail.revenue": "Дохід",
+  "detail.commission": "Комісія",
+  "detail.leadsList": "Ліди менеджера",
+  "detail.performance": "Показники",
+  "role.owner": "Власник",
+  "role.head_manager": "Керівник",
+  "role.sales_manager": "Менеджер продажів"
+}

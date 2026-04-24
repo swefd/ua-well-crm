@@ -1,0 +1,21 @@
+{
+  "title": "Dashboard",
+  "kpi.totalMembers": "Mitglieder",
+  "kpi.activeLeads": "Aktive Leads",
+  "kpi.revenueMTD": "Umsatz (Monat)",
+  "kpi.upcomingEvents": "Kommende Events",
+  "kpi.conversionRate": "Konversion",
+  "kpi.avgOccupancy": "Ø Auslastung",
+  "chart.revenue": "Umsatz nach Monat",
+  "chart.funnel": "Vertriebstrichter",
+  "chart.membership": "Mitgliederverteilung",
+  "chart.munich": "München",
+  "chart.augsburg": "Augsburg",
+  "activity.title": "Letzte Aktivitäten",
+  "activity.newMember": "Neues Mitglied",
+  "activity.newLead": "Neuer Lead",
+  "activity.payment": "Zahlung",
+  "activity.registration": "Registrierung",
+  "activity.upgrade": "Upgrade",
+  "upcoming.title": "Kommende Veranstaltungen"
+}

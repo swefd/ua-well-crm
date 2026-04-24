@@ -1,0 +1,21 @@
+{
+  "title": "Дашборд",
+  "kpi.totalMembers": "Учасників",
+  "kpi.activeLeads": "Активні ліди",
+  "kpi.revenueMTD": "Дохід (місяць)",
+  "kpi.upcomingEvents": "Майбутні заходи",
+  "kpi.conversionRate": "Конверсія",
+  "kpi.avgOccupancy": "Середня заповнюваність",
+  "chart.revenue": "Дохід по місяцях",
+  "chart.funnel": "Воронка продажів",
+  "chart.membership": "Розподіл учасників",
+  "chart.munich": "Мюнхен",
+  "chart.augsburg": "Аугсбург",
+  "activity.title": "Остання активність",
+  "activity.newMember": "Новий учасник",
+  "activity.newLead": "Новий лід",
+  "activity.payment": "Оплата",
+  "activity.registration": "Реєстрація",
+  "activity.upgrade": "Підвищення",
+  "upcoming.title": "Найближчі заходи"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Manager",
+  "subtitle": "Team und Leistung",
+  "table.name": "Name",
+  "table.role": "Rolle",
+  "table.franchise": "Franchise",
+  "table.leads": "Leads",
+  "table.members": "Mitglieder",
+  "table.calls": "Anrufe",
+  "table.revenue": "Umsatz",
+  "table.conversion": "Konversion",
+  "detail.leadsManaged": "Leads",
+  "detail.conversions": "Konversionen",
+  "detail.revenue": "Umsatz",
+  "detail.commission": "Provision",
+  "detail.leadsList": "Manager-Leads",
+  "detail.performance": "Leistung",
+  "role.owner": "Inhaber",
+  "role.head_manager": "Teamleiter",
+  "role.sales_manager": "Vertriebsmanager"
+}
